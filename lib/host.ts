@@ -40,7 +40,7 @@
  *
  * ## onActivate
  *
- * _onActivate_ is called each time a script is activated or updated. It is
+ * _onActivate_ is called once each time a script is activated or updated. It is
  * primarily used to call {@link Script.listen}, {@link Room.listen}, or
  * {@link Room.addCommand}, to have the script listening for events, messages,
  * or commands.
